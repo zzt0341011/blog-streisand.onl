@@ -1,12 +1,12 @@
 ---
 title: "免费Streisand节点分享"
-date: 2026-011-02 T02:50:00+03:00
+date: 2026-12-03 T02:50:00+03:00
 draft: false
 weight: 10
 bookFlatSection: false
 ---
 
-## 免费Streisand节点，最后更新时间2026-10-22
+## 免费Streisand节点，最后更新时间2026-12-03
 
 Streisand 是目前 iOS 上很好用的免费代理客户端，支持 VLESS、VMess、Trojan、Shadowsocks、Hysteria2 等主流协议，界面简洁，导入订阅也方便，是小火箭的平替选择。
 
@@ -32,17 +32,15 @@ Streisand 是目前 iOS 上很好用的免费代理客户端，支持 VLESS、VM
 下面是我整理的一些免费订阅，能用就用，挂了就换：
 
 ```
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#%F0%9F%87%AE%F0%9F%87%B9_IT_%E6%84%8F%E5%A4%A7%E5%88%A9_IPV4%20%288%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#%F0%9F%87%AE%F0%9F%87%B9_IT_%E6%84%8F%E5%A4%A7%E5%88%A9_IPV4%20%289%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#%F0%9F%87%AE%F0%9F%87%B9_IT_%E6%84%8F%E5%A4%A7%E5%88%A9_IPV4%20%2810%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#%F0%9F%87%AE%F0%9F%87%B9_IT_%E6%84%8F%E5%A4%A7%E5%88%A9_IPV4
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#%E6%84%8F%E5%A4%A7%E5%88%A9%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#%E6%84%8F%E5%A4%A7%E5%88%A9%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&fp=chrome&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one#%E5%BE%B7%E5%9B%BD%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#%E6%84%8F%E5%A4%A7%E5%88%A9%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none&security=tls&sni=dey.lnmarketplace.net&alpn=h2&type=xhttp&host=dey.lnmarketplace.net&path=%2Fkavir&mode=stream-one#%E7%BE%8E%E5%9B%BD%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999?#%E6%84%8F%E5%A4%A7%E5%88%A9%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#%E6%84%8F%E5%A4%A7%E5%88%A9%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
+vless://40a4b915-5e6f-4316-9bb1-e899f30608e3@172.233.129.172:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4&sid=5818adc3&type=ws&host=itunes.apple.com&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4
+vless://3c8a110d-f04d-4f0e-9579-fd00631b8830@172.236.227.60:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo&sid=664c1530&type=ws&host=itunes.apple.com&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20%282%29
+wireguard://QA9tXp3mpp1GVAmE1wF%2FKAI4vT%2Fpj6QaLaY4Lt1sXV0%3D@162.159.192.5:2408?reserved=%5B149%2C115%2C173%5D&mtu=1280#%E2%9D%93Other_2%7C1.7MB%2Fs_IPV4
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AD%F0%9F%87%B0_HK_%E9%A6%99%E6%B8%AF_IPV4
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::10]:22000?sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7_FR_%E6%B3%95%E5%9B%BD_IPV6
+vless://87ff88cc-5c1f-4f46-86b8-c43f55b71dd2@172.104.186.185:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw&sid=b29516da&type=ws&host=itunes.apple.com&path=%2Fws#%F0%9F%87%B8%F0%9F%87%AC_SG_%E6%96%B0%E5%8A%A0%E5%9D%A1_IPV4
+anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BC_TW_%E5%8F%B0%E6%B9%BE-%3E%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERGQVx1RDgzQ1x1RERGOCDmnLrlnLrmjqjojZA6ZGFmZWkuZGUg576O5Zu9IDE1X0lQVjQiLA0KICAiYWRkIjogIjE3Mi42Ny4xOTAuMTY0IiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogIjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiZ3VhbndhbmcuYXdzbm8uY29tIiwNCiAgInBhdGgiOiAiL2hscy9jY3R2NXBoZC5tM3U4IiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogImd1YW53YW5nLmF3c25vLmNvbSIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICJjaHJvbWUiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERGQVx1RDgzQ1x1RERGOF9VU1/nvo7lm71fSVBWNCAoNykiLA0KICAiYWRkIjogIjEwNC4xOC40Mi4xNjMiLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJndWFud2FuZy5hd3Nuby5jb20iLA0KICAicGF0aCI6ICIvaGxzL2NjdHY1cGhkLm0zdTgiLA0KICAidGxzIjogInRscyIsDQogICJzbmkiOiAiZ3VhbndhbmcuYXdzbm8uY29tIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogImNocm9tZSIsDQogICJpbnNlY3VyZSI6ICIwIiwNCiAgInZjbiI6ICIiLA0KICAicGNzIjogIiINCn0=
 ```
 
 **使用提醒：**
