@@ -12,7 +12,7 @@ keywords:
   - VPN для iOS
   - Бесплатные прокси
   - Streisand iOS
-date: 2026-12-13 T02:50:00+03:00
+date: 2026-12-22 T02:50:00+03:00
 draft: false
 weight: 10
 bookFlatSection: false
@@ -104,14 +104,12 @@ https://npvtunnel.dev/zh/docs/npvtunnel教程/苹果手机如何下载npvtunnel/
 Если какой-либо сервер перестал работать, просто попробуйте следующий.
 
 ```text
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#%F0%9F%87%AE%F0%9F%87%B9IT%E6%84%8F%E5%A4%A7%E5%88%A9%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#%E7%BE%8E%E5%9B%BD%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹
-vless://55a3b855-ced0-4864-8a37-a2fe8e6f7aad@82.22.26.11:25680?&security=reality&flow=xtls-rprx-vision&pbk=hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g&sid=7ce8c8e1&fp=chrome&sni=apple.com&type=tcp&headerType=none&host=apple.com&path=%2F#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN
-vless://ed7a68f5-c9df-4bb3-af62-b2ce1a6ac4b2@cdn.clainarenos.cfd:443?encryption=none&type=grpc&security=reality&sni=sports.ru&pbk=bjUEgJEJGII1poH7xdOzwJUiohV-U9Ah4eaCwdlww1Y&sid=34dc63a6398292a3&fp=firefox&serviceName=grpc#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%202932
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?&security=tls&flow=xtls-rprx-vision&fp=firefox&alpn=h2&sni=api-v2.adhara.gripe&type=tcp&headerType=none&path=%2F#Rose%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%202680
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7hVU182fDEuMk1CL3MiLCJhZGQiOiIxODUuMTIyLjEzMC4xNSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.18:19999#DE%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%9110
+vless://9c93a379-81da-40ca-9dc8-05a9f7e63ef0@31.76.104.236:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=104.165.205.11&pbk=t4nUImI52AuYuVYx0Wv-VHxX--IA9ROdnS2GRURKTXE&sid=670701520d072fba&fp=firefox#Rose%20%7C%20%F0%9F%87%A8%F0%9F%87%AD%20CH%20%7C%20VLESS%20%7C%204836
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVVNcdTMwMTBcdTlhZDhcdTkwMWZcdTgyODJcdTcwYjlcdWZmMWFodHRwczovL3ZpcC5hM2YueHl6XHUzMDExMTIiLCAiYWRkIjogIjE1OC4xNzMuNi4yMDgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.122.130.18:19999#GB%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%9117
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6og55Ge5YW4IHwgU1dFICMxIiwgImFkZCI6ICIxNTEuMjQ3Ljg4Ljg5IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2V9
 ```
 
 ---
